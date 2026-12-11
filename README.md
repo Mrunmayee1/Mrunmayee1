@@ -10,7 +10,7 @@ and I turn ideas into working prototypes in days.
 - [Test Change Planner Agent](https://github.com/Mrunmayee1/test-change-planner-agent): spec-to-test planning with an approval step
 - [Claude Skills Toolkit](https://github.com/Mrunmayee1/claude-skills-toolkit): reusable skills for QA and catalogue work
 - [Test Case Migration Toolkit](https://github.com/Mrunmayee1/test-case-migration-toolkit): migration with rejects, reporting and verification
-- 🔎 **Medical Info RAG Search**: Second place at a company wide hackathon, 2025
+- 🔎 **Medical Info RAG Search**: Second place at a company-wide hackathon, 2025
 
 ## Toolbox
 Python · Claude · Playwright · Pytest · Selenium · Pandas · SQL · Jenkins · Git
