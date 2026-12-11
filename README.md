@@ -6,8 +6,10 @@ and I turn ideas into working prototypes in days.
 
 ## What I build
 - 📈 **[Message Trend Anomaly Detector](https://github.com/Mrunmayee1/message-trend-anomaly-detector)**: flags flatlines, spikes, dips and cadence changes, with about 5x fewer false alerts than a naive baseline *(synthetic data)*
-- 🤖 **QA Support Agent**: explains test failures from logs in plain language *(coming soon)*
-- 🧰 **Claude Skills Toolkit**: reusable skills for bug creation and test-case review *(coming soon)*
+- [QA Log Explainer Agent](https://github.com/Mrunmayee1/qa-log-explainer-agent): Claude-powered failure triage with an offline demo mode
+- [Test Change Planner Agent](https://github.com/Mrunmayee1/test-change-planner-agent): spec-to-test planning with an approval step
+- [Claude Skills Toolkit](https://github.com/Mrunmayee1/claude-skills-toolkit): reusable skills for QA and catalogue work
+- [Test Case Migration Toolkit](https://github.com/Mrunmayee1/test-case-migration-toolkit): migration with rejects, reporting and verification
 - 🔎 **Medical Info RAG Search**: company hackathon winner, 2025
 
 ## Toolbox
